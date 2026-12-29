@@ -1,0 +1,42 @@
+{
+  "network": "Stellar testnet",
+  "network_passphrase": "Test SDF Network ; September 2015",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "asset": {
+    "code": "ORBIT",
+    "issuer": "GD63I6RYAPORDAA6RSDDH5DVGVTECD7Y26BW7LSVI2V35BQGI6BQGXNF"
+  },
+  "accounts": {
+    "issuer": "GD63I6RYAPORDAA6RSDDH5DVGVTECD7Y26BW7LSVI2V35BQGI6BQGXNF",
+    "jar": "GCHSOI6MMC7PYODCQLOJSPMRRLZLTHUEZNH3ZEYCYFVSJBK7DD7QM4FC",
+    "members": [
+      "GDBGDLZLLT5EABZIS76FJ44VE6IIAEZBCAVRNJ7CCXE2U5FQUNVTREMO"
+    ]
+  },
+  "amounts": {
+    "distribute": "100.0",
+    "tip": "25.0",
+    "members": 1
+  },
+  "transactions": {
+    "trustline_member1": "c7b5531d96d73d7372a368ed577ba0e60aab6289aafab184bd5605b52ee03cd8",
+    "distribution_member1": "ca87da87d50dc0bfd013d205a73f9e5a02da7bbde942c092faddbd02b735102c",
+    "tip_member1": "afa2521ab0623228d30f54ad1ae6a5448de386fad01a112aa9c3b80c16cb6ed2"
+  },
+  "balances_after": {
+    "jar_orbit": "50.0000000",
+    "member_orbit_each": [
+      "75.0000000"
+    ]
+  },
+  "verification": {
+    "transactions_successful": true,
+    "jar_delta_matches": true,
+    "jar_before": "25.0000000",
+    "jar_after": "50.0000000"
+  },
+  "verify": {
+    "jar_account": "https://horizon-testnet.stellar.org/accounts/GCHSOI6MMC7PYODCQLOJSPMRRLZLTHUEZNH3ZEYCYFVSJBK7DD7QM4FC",
+    "tip_transaction": "https://horizon-testnet.stellar.org/transactions/afa2521ab0623228d30f54ad1ae6a5448de386fad01a112aa9c3b80c16cb6ed2"
+  }
+}

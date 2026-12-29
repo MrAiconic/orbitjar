@@ -1,0 +1,53 @@
+{
+  "network": "Stellar testnet",
+  "network_passphrase": "Test SDF Network ; September 2015",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "asset": {
+    "code": "ORBIT",
+    "issuer": "GCS6K7HFBIGBTYXRZVZBPD3AZB74RU43TZXSHY4LQAQIQILJCRTYR5QX"
+  },
+  "accounts": {
+    "issuer": "GCS6K7HFBIGBTYXRZVZBPD3AZB74RU43TZXSHY4LQAQIQILJCRTYR5QX",
+    "jar": "GD6L73U5HGAYW5ETX3QOV6OJT4OD6HCY5YDDNQQLNF3ZX3DHTJR2AH5W",
+    "members": [
+      "GCWKTWN6Q6Z73N5VM2WH6CMMTMEJ4U3BCPZOOQUCMSWIQ32ZSA4TF2UX",
+      "GATBXMYU5UP7ZHUXUY3NEY2LNA53TTLYG2YGV5SJNO7IJAMJCSYOOMXJ",
+      "GDBATDJ7HPB4MPJGDKLQBQ5KU7DQW4QMMG3OG2IPC44IOBKILUBYJKSV"
+    ]
+  },
+  "amounts": {
+    "distribute": "100.0",
+    "tip": "10.0",
+    "members": 3
+  },
+  "transactions": {
+    "trustline_member1": "7573cc0c427c3696d32eb741872fce46de11fa1afe4794de32658953e1817e48",
+    "trustline_member2": "0db46fa9e4691547112b2fb90b8aa1868a68e3e16102c36c9276974cc395f1b7",
+    "trustline_member3": "1ad9d3d7b6765f0236c892759720b6a63e02d1f3436d5cc586d38d019ba1cf72",
+    "trustline_jar": "b69e1c7c71bbefd351a1153054ac13c7893325fb31e8ea0f9a1b74d11b1a9f68",
+    "distribution_member1": "0da4bf25b03edd03c772f2b42b2b0a7e56a9aadca437d47afdbea7b379eff3d8",
+    "distribution_member2": "7c35906c641ecf4c89c01c6d453e7d280c3e0c982b1f42fe3ddc11d79700b654",
+    "distribution_member3": "528ce10a3db43ff0ec192cc78bbfe889474a3704b228516cd8648fd69ee53a22",
+    "tip_member1": "cda5cf85837a374599fe455c6bc1ca7687044491b606be5f2f0284ab97ab44b1",
+    "tip_member2": "bc9e115b48f79dc6df61107d7093ab916b549b1c75ec01c9828854b715fde0dd",
+    "tip_member3": "7586c8107c8fbc8d29fd82582716e74cb8204db618f0f88b4bb7d420c5820f2e"
+  },
+  "balances_after": {
+    "jar_orbit": "30.0000000",
+    "member_orbit_each": [
+      "90.0000000",
+      "90.0000000",
+      "90.0000000"
+    ]
+  },
+  "verification": {
+    "transactions_successful": true,
+    "jar_delta_matches": true,
+    "jar_before": "0E-7",
+    "jar_after": "30.0000000"
+  },
+  "verify": {
+    "jar_account": "https://horizon-testnet.stellar.org/accounts/GD6L73U5HGAYW5ETX3QOV6OJT4OD6HCY5YDDNQQLNF3ZX3DHTJR2AH5W",
+    "tip_transaction": "https://horizon-testnet.stellar.org/transactions/cda5cf85837a374599fe455c6bc1ca7687044491b606be5f2f0284ab97ab44b1"
+  }
+}
